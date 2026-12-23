@@ -1,3 +1,5 @@
+![Banner do Brunno](banner-brunno-loop.gif)
+
 # Olá, eu sou o Brunno 👋
 
 Estou aprendendo **modelagem 3D com Blender** e **criação de jogos**, um passo de cada vez.
